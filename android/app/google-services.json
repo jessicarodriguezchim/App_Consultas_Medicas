@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "465551555011",
+    "project_id": "flutter-app-tema3-bdb4d",
+    "storage_bucket": "flutter-app-tema3-bdb4d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:465551555011:android:abde6bd75342e65797e576",
+        "android_client_info": {
+          "package_name": "com.example.flutter_actividad3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCrFd5VJt1TKuRarDSas-pCOrDmn61EO4o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
