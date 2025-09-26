@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'firebase_options.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
+import 'pages/appointment_detail_page.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -17,8 +18,11 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Flutter Demo',
-      theme: ThemeData(primarySwatch: Colors.blue),
+      title: 'App de citas Médicas',
+      theme: ThemeData(
+        useMaterial3: true,
+        colorScheme: ColorScheme.fromSeed(seedColor: Colors.blue),
+      ),
       home: const MyHomepage(),
     );
   }
@@ -122,12 +126,26 @@ class MyHomepage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    const exampleUserId = 'usuario_demo_123';
+    const exampleAppointmentId = 'cita_demo_456';
+
     return Scaffold(
-      appBar: AppBar(title: const Text('Demo Firebase')),
+      appBar: AppBar(title: const Text('Inicio - Citas Médicas')),
       body: Center(
         child: ElevatedButton(
-          onPressed: () => _guardarCitasDemo(context),
-          child: const Text('Guardar citas demo'),
+          onPressed: () {
+            Navigator.push(
+              context,
+              MaterialPageRoute(
+                builder:
+                    (_) => const AppointmentDetailPage(
+                      userId: exampleUserId,
+                      appointmentId: exampleAppointmentId,
+                    ),
+              ),
+            );
+          },
+          child: const Text('Ir a Detalle de Cita'),
         ),
       ),
     );
